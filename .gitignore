@@ -1,0 +1,13 @@
+@"
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+datasets/
+runs/
+*.mp4
+*.pt
+"@ | Out-File -FilePath .gitignore -Encoding utf8

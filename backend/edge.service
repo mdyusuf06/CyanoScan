@@ -1,0 +1,13 @@
+[Unit]
+Description=CyanoScan offline cycle delivery
+After=network-online.target
+[Service]
+Type=simple
+User=cyanoscan
+WorkingDirectory=/opt/cyanoscan/backend
+EnvironmentFile=/etc/cyanoscan-edge.env
+ExecStart=/opt/cyanoscan/.venv/bin/python edge.py --queue /var/lib/cyanoscan/outbox.sqlite
+Restart=on-failure
+RestartSec=5
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,4 @@
+.venv
+backend/data
+**/__pycache__
+node_modules

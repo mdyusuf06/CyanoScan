@@ -1,0 +1,21 @@
+{
+  "settings_version": "0.0.6",
+  "datasets_dir": "C:\\Users\\asus\\Downloads\\CyanoScan\\datasets",
+  "weights_dir": "weights",
+  "runs_dir": "runs",
+  "uuid": "79175099c7942556d6780c5cd54bc4fa4090291a8bd9c7fc790e471638226104",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "hub": true,
+  "mlflow": true,
+  "neptune": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": true
+}

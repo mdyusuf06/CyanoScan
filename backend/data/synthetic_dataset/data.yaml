@@ -1,0 +1,6 @@
+path: C:/Users/asus/Downloads/CyanoScan/backend/data/synthetic_dataset
+train: images/train
+val: images/val
+test: images/test
+nc: 2
+names: ['cyano_gas_vesicle', 'non_responsive']
